@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strick Shock | Cigarros Eletrônicos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --azul:#00bfff;
+      --amarelo:#ffd500;
+      --preto:#0a0a0a;
+      --cinza:#1a1a1a;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{
+      font-family:'Orbitron',sans-serif;
+      background:linear-gradient(135deg,var(--preto),#050505);
+      color:#fff;
+    }
+    header{
+      padding:40px 20px;
+      text-align:center;
+    }
+    header h1{
+      font-size:3rem;
+      color:var(--amarelo);
+      text-shadow:0 0 20px rgba(255,213,0,.6);
+    }
+    header p{
+      margin-top:10px;
+      color:var(--azul);
+    }
+    .produtos{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px;
+      padding:40px;
+      max-width:1200px;
+      margin:auto;
+    }
+    .card{
+      background:var(--cinza);
+      border-radius:18px;
+      padding:20px;
+      text-align:center;
+      transition:.3s;
+      box-shadow:0 10px 30px rgba(0,0,0,.6);
+    }
+    .card:hover{
+      transform:translateY(-10px) scale(1.02);
+      box-shadow:0 0 25px rgba(0,191,255,.4);
+    }
+    .card img{
+      max-width:100%;
+      height:200px;
+      object-fit:contain;
+    }
+    .card h3{
+      margin:15px 0 10px;
+      color:var(--amarelo);
+    }
+    .preco{
+      font-size:1.4rem;
+      margin:10px 0;
+      color:#00ff9c;
+    }
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 22px;
+      border-radius:30px;
+      background:linear-gradient(90deg,var(--azul),var(--amarelo));
+      color:#000;
+      font-weight:700;
+      text-decoration:none;
+      transition:.3s;
+    }
+    .btn:hover{filter:brightness(1.2)}
+    .whatsapp{
+      position:fixed;
+      bottom:20px;
+      right:20px;
+      background:#25d366;
+      padding:15px 18px;
+      border-radius:50px;
+      color:#fff;
+      font-weight:700;
+      text-decoration:none;
+      box-shadow:0 0 20px rgba(37,211,102,.6);
+    }
+    footer{
+      text-align:center;
+      padding:30px 10px;
+      font-size:.8rem;
+      color:#aaa;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>STRICK SHOCK</h1>
+    <p>Potência, sabor e estilo em cada puff</p>
+  </header>
+
+  <section class="produtos">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Vape 1" />
+      <h3>Vape Shock 5000</h3>
+      <p>Até 5000 puffs · Sabores premium</p>
+      <div class="preco">R$ 149,90</div>
+      <a class="btn" href="https://wa.me/5571983446106">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Vape 2" />
+      <h3>Vape Shock Pro</h3>
+      <p>Alta performance · Bateria durável</p>
+      <div class="preco">R$ 189,90</div>
+      <a class="btn" href="https://wa.me/5571983446106">Comprar Agora</a>
+    </div>
+    <div class="card">
+      <img src="https://via.placeholder.com/300x200" alt="Vape 3" />
+      <h3>Vape Shock Max</h3>
+      <p>Design futurista · Vapor intenso</p>
+      <div class="preco">R$ 219,90</div>
+      <a class="btn" href="https://wa.me/5571983446106">Comprar Agora</a>
+    </div>
+  </section>
+
+  <a class="whatsapp" href="https://wa.me/5571983446106">WhatsApp</a>
+
+  <footer>
+    <p>Venda proibida para menores de 18 anos</p>
+  </footer>
+</body>
+</html>
